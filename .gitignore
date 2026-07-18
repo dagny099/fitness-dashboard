@@ -31,6 +31,9 @@ sessions.db
 # Dont need to sync this
 dependency_mapper_outputs
 
+# Generated output (PDFs, exports, etc.)
+output/
+
 # MkDocs build output
 site/
 .mkdocs_build/
