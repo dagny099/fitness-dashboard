@@ -174,7 +174,7 @@ def classify_workout_types(self, df: pd.DataFrame) -> pd.DataFrame:
         
     Categories:
         - real_run: Focused running sessions (8-12 min/mile pace)
-        - choco_adventure: Walking activities (20-28 min/mile pace)  
+        - pup_walk: Walking activities (20-28 min/mile pace)  
         - mixed: Sessions combining running and walking
         - outlier: Unusual patterns requiring attention
         

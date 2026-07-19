@@ -34,7 +34,7 @@ def render_classification_correction(workout, ai_classification):
         st.write("**Your Classification:**")
         user_classification = st.selectbox(
             "What type was this workout?",
-            ["real_run", "choco_adventure", "mixed", "outlier"],
+            ["real_run", "pup_walk", "mixed", "outlier"],
             help="Select the correct classification for this workout"
         )
         

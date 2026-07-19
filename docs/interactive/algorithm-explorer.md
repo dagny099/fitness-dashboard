@@ -44,14 +44,14 @@ The Interactive Algorithm Explorer provides hands-on exploration of AI algorithm
         **Step 3: Classification Mapping**
         - **Cluster 0** (Fast): → `real_run`
         - **Cluster 1** (Medium): → `mixed`  
-        - **Cluster 2** (Slow): → `choco_adventure`
+        - **Cluster 2** (Slow): → `pup_walk`
         
     === "Results & Confidence"
         **Classifications:**
         | Workout ID | Classification | Confidence | Distance to Center |
         |------------|----------------|------------|-------------------|
         | 1 | real_run | 92% | 0.12 |
-        | 2 | choco_adventure | 88% | 0.18 |
+        | 2 | pup_walk | 88% | 0.18 |
         | 3 | mixed | 76% | 0.31 |
         
         **Confidence Calculation:**
@@ -259,7 +259,7 @@ The Interactive Algorithm Explorer provides hands-on exploration of AI algorithm
     {
         "classifications": {
             "1": "real_run",
-            "2": "choco_adventure", 
+            "2": "pup_walk", 
             "3": "mixed"
         },
         "confidence_scores": {

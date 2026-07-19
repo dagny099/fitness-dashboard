@@ -54,8 +54,14 @@ def sample_workout_data():
             continue
             
         data.append(workout)
-    
-    return pd.DataFrame(data)
+
+    df = pd.DataFrame(data)
+    # Derive duration_min the same way the DB pipeline does
+    # (model_manager.py:367). The classifier's feature columns are
+    # ['avg_pace', 'distance_mi', 'duration_min']; without this the ML
+    # path errors and silently falls back to era-based classification.
+    df['duration_min'] = (df['duration_sec'] / 60).round(1)
+    return df
 
 @pytest.fixture
 def intelligence_service():
@@ -96,7 +102,7 @@ class TestWorkoutClassification:
         assert 'classification_confidence' in result_df.columns
         
         # Classifications should be valid types
-        valid_types = ['real_run', 'choco_adventure', 'mixed', 'outlier', 'unknown']
+        valid_types = ['real_run', 'pup_walk', 'mixed', 'outlier', 'unknown']
         assert all(result_df['predicted_activity_type'].isin(valid_types))
         
         # Confidence scores should be valid (0-1)
@@ -106,10 +112,10 @@ class TestWorkoutClassification:
         """Test that classification correctly identifies workout patterns"""
         result_df = intelligence_service.classify_workout_types(sample_workout_data)
         
-        # Slow, short workouts should be classified as choco_adventure
+        # Slow, short workouts should be classified as pup_walk
         slow_workouts = result_df[result_df['avg_pace'] > 18]
-        choco_classifications = slow_workouts['predicted_activity_type'] == 'choco_adventure'
-        assert choco_classifications.sum() > 0  # Should find some choco adventures
+        walk_classifications = slow_workouts['predicted_activity_type'] == 'pup_walk'
+        assert walk_classifications.sum() > 0  # Should find some pup walks
         
         # Fast, longer workouts should be classified as real_run  
         fast_workouts = result_df[result_df['avg_pace'] < 15]

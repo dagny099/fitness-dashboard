@@ -178,7 +178,7 @@ col1, col2 = st.columns(2)
 with col1:
     user_classification = st.selectbox(
         "Correct classification:",
-        ["real_run", "choco_adventure", "mixed", "outlier"]
+        ["real_run", "pup_walk", "mixed", "outlier"]
     )
 with col2:
     user_confidence = st.slider("How confident are you?", 0, 100, 95)
