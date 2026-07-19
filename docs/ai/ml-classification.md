@@ -125,7 +125,7 @@ kmeans = KMeans(
     'pace': 22.3,          # min/mile
     'distance': 2.1,       # miles
     'duration': 2820,      # seconds (47 minutes)
-    'classification': 'choco_adventure',
+    'classification': 'pup_walk',
     'confidence': 87
 }
 ```
@@ -305,7 +305,7 @@ def generate_test_workouts():
     ]
     
     # Choco adventures: 20-28 min/mile, 1-3 miles  
-    choco_adventures = [
+    pup_walks = [
         {'pace': random.uniform(20, 28), 'distance': random.uniform(1, 3)}
         for _ in range(100)
     ]
@@ -316,7 +316,7 @@ def generate_test_workouts():
         for _ in range(50)
     ]
     
-    return real_runs + choco_adventures + mixed_activities
+    return real_runs + pup_walks + mixed_activities
 ```
 
 ### Accuracy Validation
@@ -403,7 +403,7 @@ def analyze_trends_by_classification(workouts):
     classified_workouts = classify_workout_batch(workouts)
     
     trends = {}
-    for classification in ['real_run', 'choco_adventure', 'mixed']:
+    for classification in ['real_run', 'pup_walk', 'mixed']:
         subset = [w for w in classified_workouts 
                  if w['classification'] == classification]
         
@@ -422,7 +422,7 @@ def calculate_classification_consistency(workouts):
     classifications = classify_workout_batch(workouts)
     
     consistency_by_type = {}
-    for workout_type in ['real_run', 'choco_adventure']:
+    for workout_type in ['real_run', 'pup_walk']:
         type_workouts = [w for w in classifications 
                         if w['classification'] == workout_type]
         

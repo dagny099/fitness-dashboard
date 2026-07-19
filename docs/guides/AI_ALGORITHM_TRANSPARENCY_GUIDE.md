@@ -18,7 +18,7 @@ This guide provides complete transparency into the AI algorithms powering fitnes
 - **Lines:** 75-186
 
 **What it does:**
-- Automatically categorizes workouts into: real_run, choco_adventure, mixed, outlier
+- Automatically categorizes workouts into: real_run, pup_walk, mixed, outlier
 - Uses pace, distance, and duration as features
 - Applies standardization and 3-cluster K-means
 
@@ -354,7 +354,7 @@ def render_algorithm_transparency_panel():
 
 ### **Common Algorithm Questions**
 
-**Q: Why was my workout classified as "choco_adventure"?**
+**Q: Why was my workout classified as "pup_walk"?**
 A: K-means clustering detected pace >18 min/mile + distance <4 miles pattern typical of walking workouts.
 File: `intelligence_service.py:140-147`
 

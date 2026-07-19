@@ -204,7 +204,7 @@ class IntelligenceService:
         
         Categories workouts into:
         - real_run: Focused running sessions (8-12 min/mile)
-        - choco_adventure: Walking activities (20-28 min/mile)  
+        - pup_walk: Walking activities (20-28 min/mile)  
         - mixed: Combined running/walking sessions
         - outlier: Unusual patterns requiring attention
         """

@@ -400,7 +400,7 @@ def get_confidence_indicator(confidence_score):
 
 ### **Common Algorithm Questions**
 
-**Q: Why was my workout classified as "choco_adventure"?**
+**Q: Why was my workout classified as "pup_walk"?**
 A: K-means clustering detected pace >18 min/mile + distance <4 miles pattern typical of walking workouts.
 File: `intelligence_service.py:140-147`
 
