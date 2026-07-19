@@ -21,7 +21,7 @@ flowchart TB
 
     KMeans[K-means Prediction<br/>Returns integer: 1] --> FixedMap
 
-    FixedMap[✅ FIXED: model_manager.py:577<br/>Convert int to str for lookup:<br/>str\(cluster\) or use int keys]
+    FixedMap["✅ FIXED: model_manager.py:577<br/>Convert int to str for lookup:<br/>str(cluster) or use int keys"]
 
     style FixedMap fill:#d4edda,stroke:#28a745,stroke-width:3px
 
@@ -51,11 +51,11 @@ flowchart TB
     style AssignActivity fill:#d4edda,stroke:#28a745
 
     %% Add feature boxes
-    Features[/"📊 K-means Features:<br/>1. avg_pace: 10.0 → -1.16 \(scaled\)<br/>2. distance_mi: 3.0 → -0.02 \(scaled\)<br/>3. duration_min: 30.0 → -0.78 \(scaled\)"/]
+    Features[/"📊 K-means Features:<br/>1. avg_pace: 10.0 → -1.16 (scaled)<br/>2. distance_mi: 3.0 → -0.02 (scaled)<br/>3. duration_min: 30.0 → -0.78 (scaled)"/]
 
-    Clusters[/"🎯 Cluster Centers:<br/>Cluster 0 \(pup_walk\): 23.07 min/mi<br/>Cluster 1 \(real_run\): 9.58 min/mi ← CLOSEST<br/>Cluster 2 \(mixed\): 11.69 min/mi"/]
+    Clusters[/"🎯 Cluster Centers:<br/>Cluster 0 (pup_walk): 23.07 min/mi<br/>Cluster 1 (real_run): 9.58 min/mi ← CLOSEST<br/>Cluster 2 (mixed): 11.69 min/mi"/]
 
-    Confidence[/"📈 Confidence Calculation:<br/>Distance to Cluster 0: 1.876<br/>Distance to Cluster 1: 0.809 ← MIN<br/>Distance to Cluster 2: 4.471<br/>Confidence = 1 - \(0.809/4.471\) = 81.9%"/]
+    Confidence[/"📈 Confidence Calculation:<br/>Distance to Cluster 0: 1.876<br/>Distance to Cluster 1: 0.809 ← MIN<br/>Distance to Cluster 2: 4.471<br/>Confidence = 1 - (0.809 / 4.471) = 81.9%"/]
 
     Scale -.->|"Feature transformation"| Features
     KMeans -.->|"Cluster assignment"| Clusters
