@@ -11,22 +11,22 @@ graph TB
     end
     
     subgraph "🧠 Machine Learning Intelligence"
-        D[Workout Classification<br/>87% accuracy K-means clustering]
+        D[Workout Classification<br/>K-means clustering with confidence scoring]
         E[Trend Analysis<br/>Statistical forecasting with confidence]
         F[Consistency Scoring<br/>Multi-dimensional behavior analysis]
         G[Anomaly Detection<br/>Performance pattern recognition]
     end
     
     subgraph "📊 Data Intelligence Pipeline"
-        H[Smart Data Processing<br/>14 years workout history analysis]
+        H[Smart Data Processing<br/>~12 years workout history · 2013–2025]
         I[Real-time Analytics<br/><5 second response for 1K+ workouts]
         J[Intelligent Caching<br/>Optimized for user experience]
     end
     
     subgraph "🏗️ Production Infrastructure"
-        K[MySQL Database<br/>2,409+ workout records]
+        K[MySQL Database<br/>~2,800 workout records]
         L[Environment-Aware Config<br/>Development & production ready]
-        M[Comprehensive Testing<br/>200+ test methods, 87% ML accuracy]
+        M[Comprehensive Testing<br/>139 test methods across 12 files]
     end
     
     %% Primary User Flow
@@ -82,17 +82,17 @@ Built with enterprise-grade practices including comprehensive testing, performan
 
 | Component | Capability | Performance |
 |-----------|------------|-------------|
-| **ML Classification** | K-means clustering with confidence scoring | 87% accuracy on real data |
-| **Data Processing** | 14 years of fitness data analysis | <5 seconds for 1K+ workouts |
+| **ML Classification** | K-means clustering with confidence scoring | Unsupervised — no formal accuracy benchmark |
+| **Data Processing** | ~12 years of fitness data (2013–2025) | <5 seconds for 1K+ workouts |
 | **Algorithm Transparency** | Complete source code traceability | Real-time explanation generation |
-| **Testing Coverage** | Comprehensive validation suite | 200+ test methods across 6 suites |
+| **Testing Coverage** | Comprehensive validation suite | 139 test methods across 12 files |
 | **Scalability** | Concurrent user support | 10+ simultaneous requests |
 | **Deployment** | Production infrastructure | Live demo at workouts.barbhs.com |
 
 ## Data Science Methodology
 
 ### **Problem Identification**
-Solved the "mixed activity type" problem where 14 years of workout data contained both runs (8-12 min/mile) and walks (20-28 min/mile) labeled identically, contaminating all statistical analysis.
+Solved the "mixed activity type" problem where ~12 years of workout data contained both runs (8-12 min/mile) and walks (20-28 min/mile) labeled identically, contaminating all statistical analysis.
 
 ### **Solution Approach**  
 Implemented unsupervised K-means clustering to automatically separate activities based on pace, distance, and duration patterns, enabling accurate trend analysis for the first time.

@@ -23,7 +23,7 @@ flowchart TD
     
     Classify -->|Fast Cluster<br/>Pace < 15 min/mile| RunClass[Classification: real_run<br/>Confidence: Distance-based<br/>Color: Green]
     
-    Classify -->|Slow Cluster<br/>Pace > 18 min/mile| WalkClass[Classification: choco_adventure<br/>Confidence: Distance-based<br/>Color: Orange]
+    Classify -->|Slow Cluster<br/>Pace > 18 min/mile| WalkClass[Classification: pup_walk<br/>Confidence: Distance-based<br/>Color: Orange]
     
     Classify -->|Medium Cluster<br/>Or Mixed Patterns| MixedClass[Classification: mixed<br/>Confidence: Lower<br/>Color: Blue]
     
@@ -72,7 +72,7 @@ flowchart TD
 - **Confidence**: High when clearly in fast cluster center
 - **UI Display**: Green badge, running icon
 
-### 🚶 **choco_adventure** 
+### 🚶 **pup_walk** 
 - **Criteria**: Slow cluster, typically 20-28 min/mile pace
 - **Features**: Leisurely pace, often shorter distances
 - **Confidence**: High when clearly in slow cluster center  

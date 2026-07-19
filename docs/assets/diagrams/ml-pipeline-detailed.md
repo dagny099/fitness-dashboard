@@ -21,8 +21,8 @@ graph TB
     subgraph "🤖 Machine Learning Components"
         C1[K-means Clustering<br/>sklearn.cluster.KMeans<br/>3-cluster classification]
         C2[Standard Scaler<br/>sklearn.preprocessing<br/>Feature normalization]
-        C3[Classification Logic<br/>real_run, choco_adventure<br/>mixed, outlier categories]
-        C4[Confidence Calculation<br/>Distance-based scoring<br/>87% accuracy validation]
+        C3[Classification Logic<br/>real_run, pup_walk<br/>mixed, outlier categories]
+        C4[Confidence Calculation<br/>Distance-based scoring<br/>unsupervised — no accuracy benchmark]
     end
     
     subgraph "📊 Data Processing Layer"
@@ -33,7 +33,7 @@ graph TB
     end
     
     subgraph "🗄️ Data Storage Layer"
-        E1[MySQL Database<br/>workout_summary table<br/>14 years, 2,409 records]
+        E1[MySQL Database<br/>workout_summary table<br/>~2,800 records · 2013–2025 · ~12 years]
         E2[Configuration<br/>src/config/database.py<br/>Environment-aware setup]
         E3[Session Management<br/>src/utils/session_manager.py<br/>User state & caching]
     end
@@ -123,8 +123,8 @@ AI Insight → Source Reference → Algorithm Registry → Explanation Card
 - **Input Features**: `avg_pace`, `distance_mi`, `duration_sec`
 - **Preprocessing**: StandardScaler normalization
 - **Algorithm**: K-means clustering (n_clusters=3)
-- **Categories**: `real_run`, `choco_adventure`, `mixed`, `outlier`
-- **Confidence**: Distance-based scoring with 87% validation accuracy
+- **Categories**: `real_run`, `pup_walk`, `mixed`, `outlier`
+- **Confidence**: Distance-based scoring (unsupervised clustering — no formal accuracy benchmark)
 
 ### Performance Specifications
 - **Classification Speed**: <5 seconds for 1,000+ workouts
@@ -133,8 +133,8 @@ AI Insight → Source Reference → Algorithm Registry → Explanation Card
 - **Concurrent Users**: 10+ simultaneous requests supported
 
 ### Testing Coverage  
-- **200+ test methods** across 6 comprehensive suites
-- **ML validation**: Classification accuracy benchmarks
+- **139 test methods** across 12 test files
+- **ML validation**: Classification and confidence-scoring checks
 - **Performance benchmarks**: Response time validation
 - **Integration tests**: End-to-end pipeline validation
 - **Scalability tests**: 10K+ workout capacity verification
